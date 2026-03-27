@@ -1,0 +1,69 @@
+:root {
+  font-family: Inter, Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f5f3ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg-gradient: linear-gradient(135deg, #1a0b2e 0%, #000000 100%);
+  --nav-text: #ddd3eb;
+  --nav-text-active: #ffffff;
+  --nav-active-bg: rgba(255, 255, 255, 0.1);
+  --muted-1: #beb1d8;
+  --muted-2: #d5cde4;
+  --badge-text: #efe9ff;
+  --badge-bg: rgba(170, 132, 255, 0.2);
+  --button-text: #f5eeff;
+  --button-bg: rgba(153, 109, 255, 0.28);
+  --button-border: rgba(190, 165, 255, 0.35);
+  --icon-link: #e8ddff;
+  --timeline-line: rgba(181, 145, 255, 0.5);
+  --timeline-dot: #8d5cff;
+  --accent-icon: #b997ff;
+}
+
+:root[data-theme='light'] {
+  color: #251a38;
+  --bg-gradient: linear-gradient(135deg, #f2ebff 0%, #efe7ff 45%, #ddd0ff 100%);
+  --nav-text: #4f4171;
+  --nav-text-active: #241838;
+  --nav-active-bg: rgba(79, 65, 113, 0.14);
+  --muted-1: #5c4d81;
+  --muted-2: #4a3d68;
+  --badge-text: #32234f;
+  --badge-bg: rgba(134, 103, 211, 0.2);
+  --button-text: #2f2345;
+  --button-bg: rgba(166, 136, 236, 0.34);
+  --button-border: rgba(108, 80, 169, 0.36);
+  --icon-link: #3f2f62;
+  --timeline-line: rgba(112, 87, 171, 0.45);
+  --timeline-dot: #6f48cc;
+  --accent-icon: #7b54d6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: inherit;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
